@@ -1,0 +1,1 @@
+![A flow chart displaying a visualisation of the NPQ registration flow](https://raw.githubusercontent.com/wiki/DFE-Digital/npq-registration/visualisations/registration_wizard_visualisation.png)
