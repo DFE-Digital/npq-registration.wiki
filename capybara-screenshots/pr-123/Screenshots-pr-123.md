@@ -1,0 +1,1 @@
+![Foo](https://raw.githubusercontent.com/wiki/DFE-Digital/npq-registration/capybara-screenshots/pr-123/screenshot_2023-06-01-11-24-04.873.png)
