@@ -1,1 +1,0 @@
-![capybara-screenshots/1113-have-ofsted-urn/screenshot_2023-06-12-09-44-18.085.png](https://raw.githubusercontent.com/wiki/DFE-Digital/npq-registration/capybara-screenshots/1113-have-ofsted-urn/screenshot_2023-06-12-09-44-18.085.png)
