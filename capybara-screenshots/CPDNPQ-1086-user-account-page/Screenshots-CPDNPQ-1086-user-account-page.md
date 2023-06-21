@@ -1,1 +1,0 @@
-![capybara-screenshots/CPDNPQ-1086-user-account-page/screenshot_2023-06-19-10-06-17.441.png](https://raw.githubusercontent.com/wiki/DFE-Digital/npq-registration/capybara-screenshots/CPDNPQ-1086-user-account-page/screenshot_2023-06-19-10-06-17.441.png)
