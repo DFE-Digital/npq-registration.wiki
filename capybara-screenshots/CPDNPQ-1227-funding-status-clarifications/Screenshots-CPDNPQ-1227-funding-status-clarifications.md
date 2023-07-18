@@ -1,0 +1,1 @@
+![capybara-screenshots/CPDNPQ-1227-funding-status-clarifications/screenshot_2023-07-18-17-55-22.264.png](https://raw.githubusercontent.com/wiki/DFE-Digital/npq-registration/capybara-screenshots/CPDNPQ-1227-funding-status-clarifications/screenshot_2023-07-18-17-55-22.264.png)
