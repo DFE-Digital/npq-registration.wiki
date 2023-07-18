@@ -1,0 +1,1 @@
+![capybara-screenshots/CPDNPQ-1201-add-funding-to-funding-edge-cases/screenshot_2023-07-18-14-16-34.956.png](https://raw.githubusercontent.com/wiki/DFE-Digital/npq-registration/capybara-screenshots/CPDNPQ-1201-add-funding-to-funding-edge-cases/screenshot_2023-07-18-14-16-34.956.png)
