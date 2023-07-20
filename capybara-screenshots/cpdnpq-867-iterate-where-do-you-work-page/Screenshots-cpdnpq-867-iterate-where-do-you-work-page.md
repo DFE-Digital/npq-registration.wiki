@@ -1,1 +1,0 @@
-![capybara-screenshots/cpdnpq-867-iterate-where-do-you-work-page/screenshot_2023-07-20-13-37-38.645.png](https://raw.githubusercontent.com/wiki/DFE-Digital/npq-registration/capybara-screenshots/cpdnpq-867-iterate-where-do-you-work-page/screenshot_2023-07-20-13-37-38.645.png)
