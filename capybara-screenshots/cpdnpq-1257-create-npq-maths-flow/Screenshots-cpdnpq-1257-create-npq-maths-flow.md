@@ -1,0 +1,1 @@
+![capybara-screenshots/cpdnpq-1257-create-npq-maths-flow/screenshot_2023-08-07-11-50-00.818.png](https://raw.githubusercontent.com/wiki/DFE-Digital/npq-registration/capybara-screenshots/cpdnpq-1257-create-npq-maths-flow/screenshot_2023-08-07-11-50-00.818.png)
