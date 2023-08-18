@@ -1,1 +1,0 @@
-![capybara-screenshots/remove-confirmation-page/screenshot_2023-08-18-09-15-45.397.png](https://raw.githubusercontent.com/wiki/DFE-Digital/npq-registration/capybara-screenshots/remove-confirmation-page/screenshot_2023-08-18-09-15-45.397.png)
