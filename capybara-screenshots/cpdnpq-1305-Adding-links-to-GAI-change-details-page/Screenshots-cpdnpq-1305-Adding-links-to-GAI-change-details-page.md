@@ -1,1 +1,0 @@
-![capybara-screenshots/cpdnpq-1305-Adding-links-to-GAI-change-details-page/screenshot_2023-08-31-16-22-52.440.png](https://raw.githubusercontent.com/wiki/DFE-Digital/npq-registration/capybara-screenshots/cpdnpq-1305-Adding-links-to-GAI-change-details-page/screenshot_2023-08-31-16-22-52.440.png)
