@@ -1,1 +1,0 @@
-![capybara-screenshots/upgrade-to-rails-7/screenshot_2023-10-09-06-56-10.909.png](https://raw.githubusercontent.com/wiki/DFE-Digital/npq-registration/capybara-screenshots/upgrade-to-rails-7/screenshot_2023-10-09-06-56-10.909.png)
